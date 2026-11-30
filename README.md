@@ -43,3 +43,17 @@ The test cases are documented in an Excel workbook with the following details:
 
 ## Disclaimer
 This project is created for learning and portfolio purposes. Testing results reflect observations recorded during the original testing period.
+
+## Excel Test Case Workbook
+
+The complete manual test case documentation is available in the Excel workbook:
+
+**File:** HP_TestCase.xlsx
+
+The workbook contains 9 testing modules covering the HP India online store.
+
+You can download the workbook from this repository and open it using Microsoft Excel.
+
+## Repository Contents
+- README.md – Project documentation
+- HP_TestCase.xlsx – Manual testing test cases
