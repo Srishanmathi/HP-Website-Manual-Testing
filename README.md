@@ -48,7 +48,7 @@ This project is created for learning and portfolio purposes. Testing results ref
 
 The complete manual test case documentation is available in the Excel workbook:
 
-**File:** HP_TestCase.xlsx
+**File:** HP_Website_Manual_Test_Case.xlsx
 
 The workbook contains 9 testing modules covering the HP India online store.
 
